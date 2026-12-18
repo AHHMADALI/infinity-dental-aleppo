@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مركز انفنتي لطب الأسنان — Infinity Dental Center | حلب الفرقان</title>
+<meta name="description" content="مركز انفنتي لطب الأسنان Infinity Dental Center: ابتسامة هوليوود وزراعة أسنان، ثلاثة فروع في سرمدا والدانا وحلب الفرقان. للحجز والاستفسار واتساب 0987117316">
+<style>
+:root{--navy800:#163859;--navy900:#0f2942;--navy950:#091a2b;--teal500:#14b8a6;--teal600:#0d9488;--teal700:#0f766e;--gold400:#fbbf24;--gold500:#d97706;--ink:#1e293b;--muted:#64748b;--bg:#f8fafc;--card:#fff;--line:#e2e8f0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo','Tajawal','Segoe UI',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:16px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,var(--navy800),var(--teal600));display:flex;align-items:center;justify-content:center;color:#fff;font-size:24px;font-weight:800;box-shadow:0 8px 20px rgba(13,148,136,.35)}
+.brand b{color:var(--navy900);font-size:19px;display:block;line-height:1.3}
+.brand span{color:var(--muted);font-size:13px}
+.links{display:flex;gap:22px;font-weight:600;color:var(--navy800)}
+.links a:hover{color:var(--teal600)}
+.btn{display:inline-block;background:var(--teal600);color:#fff!important;padding:11px 24px;border-radius:999px;font-weight:700;border:0;cursor:pointer;font-family:inherit;font-size:16px;transition:.2s;box-shadow:0 8px 20px rgba(13,148,136,.3)}
+.btn:hover{background:var(--teal700);transform:translateY(-2px)}
+.btn.gold{background:linear-gradient(135deg,var(--gold400),var(--gold500));box-shadow:0 8px 20px rgba(217,119,6,.3)}
+.btn.ghost{background:#fff;color:var(--navy800)!important;border:2px solid var(--teal500);box-shadow:none}
+.hero{background:radial-gradient(900px 500px at 85% -10%,rgba(20,184,166,.35),transparent 60%),radial-gradient(700px 400px at 10% 110%,rgba(251,191,36,.25),transparent 60%),linear-gradient(160deg,var(--navy950),var(--navy800) 60%,var(--teal700));color:#fff;padding:84px 0 72px;text-align:center}
+.badge{display:inline-block;background:rgba(251,191,36,.15);color:var(--gold400);border:1px solid rgba(251,191,36,.5);padding:5px 18px;border-radius:999px;font-weight:700;font-size:14px;margin-bottom:20px}
+.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.35;font-weight:800}
+.hero h1 .g{color:var(--gold400)}
+.hero p{max-width:680px;margin:18px auto 30px;color:#cbd5e1;font-size:18px}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.trust{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:42px}
+.trust div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:14px 22px;font-weight:700}
+.trust small{display:block;color:#94a3b8;font-weight:500}
+section{padding:72px 0}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 44px}
+.sec-head .k{color:var(--teal600);font-weight:800;letter-spacing:.5px}
+.sec-head h2{color:var(--navy900);font-size:clamp(26px,4.5vw,38px);line-height:1.4}
+.sec-head p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 24px;transition:.25s;cursor:pointer}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(15,41,66,.12);border-color:var(--teal500)}
+.ic{width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,rgba(20,184,166,.15),rgba(251,191,36,.2));display:flex;align-items:center;justify-content:center;font-size:27px;margin-bottom:16px}
+.card h3{color:var(--navy900);margin-bottom:8px;font-size:20px}
+.card p{color:var(--muted);font-size:15px}
+.card .go{color:var(--teal600);font-weight:800;margin-top:14px;display:inline-block}
+.std{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.std .card{cursor:default;text-align:center}
+.booking{background:linear-gradient(160deg,var(--navy900),var(--navy800));color:#fff;border-radius:28px;padding:44px 34px;display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:start}
+.booking h2{font-size:30px;line-height:1.45}
+.booking p{color:#cbd5e1;margin-top:10px}
+form{display:grid;gap:14px}
+label{font-weight:700;font-size:14px;color:#e2e8f0}
+input,select,textarea{width:100%;padding:13px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font-family:inherit;font-size:16px}
+select option{color:#111}
+input::placeholder,textarea::placeholder{color:#94a3b8}
+.loc{display:grid;grid-template-columns:1fr 1.4fr;gap:24px;align-items:stretch}
+.loc .info{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px}
+.loc .info h3{color:var(--navy900);margin-bottom:12px}
+.loc .info p{color:var(--muted);margin-bottom:10px}
+iframe{width:100%;height:100%;min-height:320px;border:0;border-radius:20px}
+footer{background:var(--navy950);color:#94a3b8;padding:38px 0;text-align:center}
+footer b{color:#fff}
+.wa{position:fixed;bottom:22px;left:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;font-size:30px;box-shadow:0 12px 28px rgba(37,211,102,.45);transition:.2s}
+.wa:hover{transform:scale(1.08)}
+@media(max-width:820px){.links{display:none}.booking,.loc{grid-template-columns:1fr}.hero{padding:60px 0 54px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home"><span class="logo">∞</span><span><b>مركز انفنتي لطب الأسنان</b><span>Infinity Dental Center</span></span></a>
+  <nav class="links"><a href="#services">خدماتنا</a><a href="#standards">ليش نحنا</a><a href="#booking">احجز موعدك</a><a href="#branches">فروعنا</a><a href="#location">الموقع</a></nav>
+  <a class="btn" href="https://wa.me/963987117316?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%86%D9%81%D9%86%D8%AA%D9%8A%20%D9%84%D8%B7%D8%A8%20%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86%D8%8C%20%D8%A8%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF" target="_blank" rel="noopener">احجز واتساب</a>
+</div></header>
+
+<section class="hero" id="home" style="padding-top:84px"><div class="wrap">
+  <span class="badge">✨ ثلاثة فروع: سرمدا · الدانا · حلب الفرقان</span>
+  <h1>ابتسامة تليق فيك <span class="g">بلا حدود</span><br>في مركز انفنتي لطب الأسنان</h1>
+  <p>مركز تخصصي متكامل في طب الأسنان: ابتسامة هوليوود وزراعة أسنان، بثلاثة فروع تخدمكم في سرمدا والدانا وحلب.</p>
+  <div class="cta">
+    <a class="btn gold" href="#booking">احجز موعدك الآن</a>
+    <a class="btn ghost" href="#services">شوف خدماتنا</a>
+  </div>
+  <div class="trust">
+    <div>3 فروع<small>سرمدا · الدانا · حلب</small></div>
+    <div>21.8 ألف متابع<small>على إنستغرام</small></div>
+    <div>ابتسامة هوليوود<small>وزراعة أسنان</small></div>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="sec-head"><span class="k">خدماتنا</span><h2>خدمات متكاملة لابتسامتك</h2><p>اضغط على أي خدمة لحجزها مباشرة عبر واتساب.</p></div>
+  <div class="grid">
+    <div class="card" onclick="pick('ابتسامة هوليوود / فينير')"><div class="ic">😁</div><h3>ابتسامة هوليوود وفينير</h3><p>قشرة تجميلية للأسنان لابتسامة متناسقة ومشرقة.</p><span class="go">احجز الخدمة ←</span></div>
+    <div class="card" onclick="pick('زراعة أسنان')"><div class="ic">🦷</div><h3>زراعة أسنان</h3><p>تعويض الأسنان المفقودة بزرعات ثابتة بمظهر ووظيفة طبيعية.</p><span class="go">احجز الخدمة ←</span></div>
+    <div class="card" onclick="pick('تبييض الأسنان')"><div class="ic">✨</div><h3>تبييض الأسنان</h3><p>تبييض آمن لابتسامة أفتح وأكثر إشراقاً.</p><span class="go">احجز الخدمة ←</span></div>
+    <div class="card" onclick="pick('تقويم الأسنان')"><div class="ic">😬</div><h3>تقويم الأسنان</h3><p>تصحيح اصطفاف الأسنان وإطباقها لابتسامة متناسقة.</p><span class="go">احجز الخدمة ←</span></div>
+    <div class="card" onclick="pick('علاج عصب')"><div class="ic">🩺</div><h3>علاج عصب</h3><p>علاج جذور الأسنان وتخفيف الألم والحفاظ على السن.</p><span class="go">احجز الخدمة ←</span></div>
+    <div class="card" onclick="pick('تركيبات الأسنان')"><div class="ic">💎</div><h3>تركيبات الأسنان</h3><p>تيجان وجسور بمظهر طبيعي لحماية الأسنان واستعادة شكلها.</p><span class="go">احجز الخدمة ←</span></div>
+  </div>
+</div></section>
+
+<section class="std" id="standards"><div class="wrap">
+  <div class="sec-head"><span class="k">ليش انفنتي؟</span><h2>معايير تليق بثقتك</h2></div>
+  <div class="grid">
+    <div class="card"><div class="ic" style="margin:0 auto 16px">🩺</div><h3>استشارة قبل أي إجراء</h3><p>نقيّم حالتك ونشرح الخيارات المناسبة إلك قبل البدء.</p></div>
+    <div class="card"><div class="ic" style="margin:0 auto 16px">🧼</div><h3>تعقيم ونظافة</h3><p>التزام بمعايير التعقيم وسلامة المراجعين بكل جلسة.</p></div>
+    <div class="card"><div class="ic" style="margin:0 auto 16px">🎯</div><h3>خطة مصممة إلك</h3><p>كل حالة إلها خطة علاج خاصة حسب احتياجك وهدفك.</p></div>
+    <div class="card"><div class="ic" style="margin:0 auto 16px">📍</div><h3>ثلاثة فروع</h3><p>سرمدا والدانا وحلب الفرقان — قريبين منك وين ما كنت.</p></div>
+  </div>
+</div></section>
+
+<section id="branches" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><span class="k">فروعنا</span><h2>ثلاثة فروع بخدمتكم</h2></div>
+  <div class="grid">
+    <div class="card" style="cursor:default;text-align:center"><div class="ic" style="margin:0 auto 16px">📍</div><h3>الفرع الأول — سرمدا</h3><p>برج التجارة</p></div>
+    <div class="card" style="cursor:default;text-align:center"><div class="ic" style="margin:0 auto 16px">📍</div><h3>الفرع الثاني — الدانا</h3><p>طريق المولات</p></div>
+    <div class="card" style="cursor:default;text-align:center"><div class="ic" style="margin:0 auto 16px">📍</div><h3>الفرع الثالث — حلب</h3><p>الفرقان</p></div>
+  </div>
+</div></section>
+
+<section id="booking"><div class="wrap">
+  <div class="booking">
+    <div>
+      <h2>احجز موعدك بثواني</h2>
+      <p>عبّي النموذج وبيوصلك تأكيد الحجز عبر واتساب مباشرة على رقم المركز.</p>
+      <p style="margin-top:18px">📱 واتساب / اتصال: <a href="tel:+963987117316" style="color:var(--gold400);font-weight:800" dir="ltr">0987 117 316</a></p>
+      <p>🕐 للحجز والاستفسار تواصل واتساب (الجمعة مغلق)</p>
+    </div>
+    <form id="bookForm">
+      <div><label for="name">الاسم الكريم</label><input id="name" required placeholder="مثال: سارة أحمد"></div>
+      <div><label for="service">الخدمة المطلوبة</label>
+        <select id="service">
+          <option>ابتسامة هوليوود / فينير</option><option>زراعة أسنان</option><option>تبييض الأسنان</option>
+          <option>تقويم الأسنان</option><option>علاج عصب</option><option>تركيبات الأسنان</option><option>استشارة عامة</option>
+        </select></div>
+      <div><label for="branch">الفرع</label><select id="branch"><option>فرع حلب — الفرقان</option><option>فرع سرمدا — برج التجارة</option><option>فرع الدانا — طريق المولات</option></select></div>
+      <div><label for="when">الوقت المفضل</label><input id="when" placeholder="مثال: السبت بعد الظهر"></div>
+      <div><label for="note">ملاحظات (اختياري)</label><textarea id="note" rows="2" placeholder="أي تفاصيل حابب تخبرنا ياها"></textarea></div>
+      <button class="btn gold" type="submit" style="width:100%">إرسال طلب الحجز واتساب 💬</button>
+    </form>
+  </div>
+</div></section>
+
+<section id="location" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><span class="k">موقعنا</span><h2>زورونا بفرع حلب — الفرقان</h2></div>
+  <div class="loc">
+    <div class="info">
+      <h3>📍 العنوان</h3>
+      <p>الفرع الثالث: حلب — الفرقان<br>الفرع الأول: سرمدا — برج التجارة<br>الفرع الثاني: الدانا — طريق المولات</p>
+      <h3>📱 التواصل</h3>
+      <p>واتساب / اتصال: <a href="tel:+963987117316" dir="ltr" style="font-weight:800;color:var(--teal600)">0987 117 316</a></p>
+      <p>للحجز والاستفسار تواصل واتساب (الجمعة مغلق)<br>إنستغرام: <a href="https://www.instagram.com/infinity.dental.ce" target="_blank" rel="noopener" dir="ltr" style="font-weight:800;color:var(--teal600)">@infinity.dental.ce</a><br>البريد: <a href="mailto:infinity.dental.ce@gmail.com" dir="ltr" style="font-weight:700;color:var(--teal600)">infinity.dental.ce@gmail.com</a></p>
+      <a class="btn" style="margin-top:10px" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Infinity+Dental+Center+Al-Furqan+Aleppo">الاتجاهات على الخريطة 🗺️</a>
+    </div>
+    <iframe loading="lazy" title="موقع مركز انفنتي لطب الأسنان على الخريطة" src="https://www.google.com/maps?q=Infinity+Dental+Center+Al-Furqan+Aleppo&output=embed"></iframe>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p><b>مركز انفنتي لطب الأسنان</b> — Infinity Dental Center</p>
+  <p>سرمدا · الدانا · حلب الفرقان · <span dir="ltr">0987 117 316</span></p>
+  <p style="margin-top:14px;font-size:13px">Powered by BAYMAX</p>
+</div></footer>
+
+<a class="wa" href="https://wa.me/963987117316" target="_blank" rel="noopener" aria-label="تواصل واتساب">💬</a>
+<script>
+function pick(s){var sel=document.getElementById('service');for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===s){sel.selectedIndex=i;break;}}document.getElementById('booking').scrollIntoView({behavior:'smooth'});}
+document.getElementById('bookForm').addEventListener('submit',function(e){e.preventDefault();
+var name=document.getElementById('name').value.trim(),service=document.getElementById('service').value,branch=document.getElementById('branch').value,when=document.getElementById('when').value.trim(),note=document.getElementById('note').value.trim();
+var msg='مرحباً مركز انفنتي لطب الأسنان 🌹\nأنا '+name+'، بدي احجز موعد.\nالفرع: '+branch+'\nالخدمة: '+service+(when?'\nالوقت المفضل: '+when:'')+(note?'\nملاحظات: '+note:'');
+window.open('https://wa.me/963987117316?text='+encodeURIComponent(msg),'_blank');});
+</script>
+</body>
+</html>
